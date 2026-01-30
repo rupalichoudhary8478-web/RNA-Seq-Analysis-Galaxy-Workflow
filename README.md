@@ -60,5 +60,5 @@ Advanced Options: * Go to Output Options -> Output Selector.
 Check the box for Output normalized counts.
 Outputs: Three files are generated: *RESULT FILE, **PLOTS, and *NORMALISED COUNTS FILE
 Results image, image, image, image, image
-Author : Nitasha lamba
+Author : Rupali Choudhary
 Btech Biotechnology Shoolini University
